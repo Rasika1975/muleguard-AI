@@ -1,0 +1,20 @@
+# Python / Backend
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Large Datasets (PaySim CSV ko push hone se rokne ke liye)
+backend/data/*.csv
+*.csv
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# System & Editor
+.vscode/
+.DS_Store
