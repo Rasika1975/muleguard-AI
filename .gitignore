@@ -8,6 +8,7 @@ __pycache__/
 # Large Datasets (PaySim CSV ko push hone se rokne ke liye)
 backend/data/*.csv
 *.csv
+!backend/data/sample_transactions.csv
 
 # Node / Frontend
 frontend/node_modules/
